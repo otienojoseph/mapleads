@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --ml-green: #16a34a;
+  --ml-surface: #ffffff;
+  --ml-border: #e5e7eb;
+  --ml-text: #111827;
+  --ml-text-muted: #6b7280;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ml-text);
+  background: var(--ml-surface);
+  margin: 0;
+  padding: 0;
+}
